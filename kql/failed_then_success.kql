@@ -1,0 +1,10 @@
+SigninLogs
+| where TimeGenerated > ago(24h)
+| summarize
+    failures=countif(ResultType != "0"),
+    successes=countif(ResultType == "0"),
+    firstSeen=min(TimeGenerated),
+    lastSeen=max(TimeGenerated)
+  by UserPrincipalName, IPAddress
+| where failures >= 3 and successes >= 1
+| extend Severity="High", MitreTechnique="T1110/T1078"

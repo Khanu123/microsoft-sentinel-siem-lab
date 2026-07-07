@@ -1,0 +1,8 @@
+[
+  {"TimeGenerated":"2026-07-07T08:00:00","UserPrincipalName":"admin@contoso.example","IPAddress":"198.51.100.44","ResultType":"50126","ResultDescription":"Invalid username or password","Location":"GB","IsPrivileged":true},
+  {"TimeGenerated":"2026-07-07T08:01:00","UserPrincipalName":"admin@contoso.example","IPAddress":"198.51.100.44","ResultType":"50126","ResultDescription":"Invalid username or password","Location":"GB","IsPrivileged":true},
+  {"TimeGenerated":"2026-07-07T08:02:00","UserPrincipalName":"admin@contoso.example","IPAddress":"198.51.100.44","ResultType":"50126","ResultDescription":"Invalid username or password","Location":"GB","IsPrivileged":true},
+  {"TimeGenerated":"2026-07-07T08:03:00","UserPrincipalName":"admin@contoso.example","IPAddress":"198.51.100.44","ResultType":"0","ResultDescription":"Success","Location":"GB","IsPrivileged":true},
+  {"TimeGenerated":"2026-07-07T09:30:00","UserPrincipalName":"sec.admin@contoso.example","IPAddress":"203.0.113.90","ResultType":"0","ResultDescription":"Success","Location":"CN","IsPrivileged":true},
+  {"TimeGenerated":"2026-07-07T09:35:00","UserPrincipalName":"analyst@contoso.example","IPAddress":"10.0.9.10","ResultType":"0","ResultDescription":"Success","Location":"GB","IsPrivileged":false}
+]

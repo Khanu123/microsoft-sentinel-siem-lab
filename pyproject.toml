@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microsoft-sentinel-siem-lab"
+version = "1.0.0"
+description = "Microsoft Sentinel SIEM lab with KQL detections, sample logs, and tests."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

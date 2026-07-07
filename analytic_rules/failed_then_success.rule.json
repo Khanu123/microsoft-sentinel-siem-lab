@@ -1,0 +1,9 @@
+{
+  "displayName": "Repeated failed sign-ins followed by success",
+  "severity": "High",
+  "tactics": ["CredentialAccess", "InitialAccess"],
+  "techniques": ["T1110", "T1078"],
+  "queryFile": "kql/failed_then_success.kql",
+  "entityMappings": ["UserPrincipalName", "IPAddress"],
+  "description": "Detects repeated failed sign-ins from the same IP followed by a successful sign-in."
+}

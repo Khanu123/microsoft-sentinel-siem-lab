@@ -1,0 +1,6 @@
+SecurityEvent
+| where EventID == 4688
+| where NewProcessName has "powershell"
+| where CommandLine has_any ("-enc", "-encodedcommand", "FromBase64String")
+| project TimeGenerated, Computer, Account, NewProcessName, CommandLine
+| extend Severity="High", MitreTechnique="T1059.001"

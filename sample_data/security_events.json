@@ -1,0 +1,5 @@
+[
+  {"TimeGenerated":"2026-07-07T10:00:00","Computer":"win-07","Account":"umar","EventID":4688,"NewProcessName":"powershell.exe","CommandLine":"powershell.exe -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAKQA="},
+  {"TimeGenerated":"2026-07-07T10:05:00","Computer":"win-08","Account":"it.admin","EventID":4688,"NewProcessName":"cmd.exe","CommandLine":"cmd.exe /c whoami"},
+  {"TimeGenerated":"2026-07-07T11:10:00","Computer":"dc-01","Account":"admin","EventID":1102,"NewProcessName":"wevtutil.exe","CommandLine":"wevtutil cl Security"}
+]

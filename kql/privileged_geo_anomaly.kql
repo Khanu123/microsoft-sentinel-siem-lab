@@ -1,0 +1,6 @@
+SigninLogs
+| where ResultType == "0"
+| where IsPrivileged == true
+| where Location !in ("GB", "United Kingdom")
+| project TimeGenerated, UserPrincipalName, IPAddress, Location, ResultDescription
+| extend Severity="High", MitreTechnique="T1078"
