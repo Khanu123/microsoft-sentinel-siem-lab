@@ -6,6 +6,10 @@
 
 Microsoft Sentinel SIEM Lab is a defensive project showing how I would design beginner-friendly Sentinel detections, incident triage notes, and KQL analytics for common SOC scenarios.
 
+## Screenshot
+
+![Microsoft Sentinel SIEM Lab incident preview](docs/screenshots/report-preview.png)
+
 ## What This Project Shows
 
 - KQL queries for suspicious sign-ins, impossible travel, and endpoint execution.
