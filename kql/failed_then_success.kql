@@ -1,10 +1,13 @@
 SigninLogs
 | where TimeGenerated > ago(24h)
+| extend WindowStart=bin(TimeGenerated, 30m)
 | summarize
     failures=countif(ResultType != "0"),
     successes=countif(ResultType == "0"),
-    firstSeen=min(TimeGenerated),
-    lastSeen=max(TimeGenerated)
-  by UserPrincipalName, IPAddress
-| where failures >= 3 and successes >= 1
+    firstFailure=minif(TimeGenerated, ResultType != "0"),
+    lastFailure=maxif(TimeGenerated, ResultType != "0"),
+    firstSuccess=minif(TimeGenerated, ResultType == "0")
+  by WindowStart, UserPrincipalName, IPAddress
+| where failures >= 3 and successes >= 1 and firstSuccess > lastFailure
+| where datetime_diff("minute", firstSuccess, lastFailure) <= 30
 | extend Severity="High", MitreTechnique="T1110/T1078"

@@ -1,0 +1,13 @@
+{
+  "displayName": "Privileged sign-in from an unexpected location",
+  "severity": "High",
+  "tactics": ["InitialAccess", "Persistence"],
+  "techniques": ["T1078"],
+  "queryFile": "kql/privileged_geo_anomaly.kql",
+  "queryFrequency": "PT1H",
+  "queryPeriod": "PT1H",
+  "triggerOperator": "GreaterThan",
+  "triggerThreshold": 0,
+  "entityMappings": ["UserPrincipalName", "IPAddress"],
+  "description": "Flags successful privileged sign-ins outside the lab's approved location set."
+}

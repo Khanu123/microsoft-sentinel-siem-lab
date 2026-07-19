@@ -25,9 +25,9 @@ Microsoft Sentinel SIEM Lab is a defensive project showing how I would design be
 - KQL queries for suspicious sign-ins, impossible travel, and endpoint execution.
 - Synthetic `SigninLogs` and `SecurityEvent` data for safe testing.
 - Python validation logic that mirrors the detection intent.
-- Tests proving the sample detections work.
+- Tests proving positive detections, event ordering, correlation windows, and benign exclusions.
 - Incident response notes for evidence collection and false-positive handling.
-- Example analytic rule metadata that maps detections to MITRE ATT&CK.
+- Deployable analytic-rule metadata for all three detections, including frequency, period, entities, and MITRE ATT&CK mappings.
 
 ## Detection Scenarios
 
@@ -58,6 +58,10 @@ ENCODED_POWERSHELL: win-07 powershell.exe -enc ...
 ## How This Helps a SOC Analyst
 
 The project shows how raw Sentinel logs become actionable incidents: detection logic, severity, entities, MITRE context, evidence to collect, and false-positive checks.
+
+## Evidence Scope
+
+The lab contains **three KQL analytic detections**, matching metadata for all three rules, six synthetic `SigninLogs` records, and three synthetic `SecurityEvent` records. The generated example report uses only these included records.
 
 ## Responsible Use
 

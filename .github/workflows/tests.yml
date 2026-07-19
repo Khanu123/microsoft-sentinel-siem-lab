@@ -1,0 +1,19 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  sentinel-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - run: PYTHONPATH=src python -m sentinel_siem_lab.detector --report docs/examples/example_incident_report.md
+      - run: python -m json.tool analytic_rules/failed_then_success.rule.json > /dev/null
+      - run: python -m json.tool analytic_rules/privileged_geo_anomaly.rule.json > /dev/null
+      - run: python -m json.tool analytic_rules/encoded_powershell.rule.json > /dev/null

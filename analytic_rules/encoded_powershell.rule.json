@@ -1,0 +1,13 @@
+{
+  "displayName": "Encoded PowerShell process execution",
+  "severity": "High",
+  "tactics": ["Execution", "DefenseEvasion"],
+  "techniques": ["T1059.001"],
+  "queryFile": "kql/encoded_powershell.kql",
+  "queryFrequency": "PT15M",
+  "queryPeriod": "PT15M",
+  "triggerOperator": "GreaterThan",
+  "triggerThreshold": 0,
+  "entityMappings": ["Computer", "Account"],
+  "description": "Detects process-creation events containing common encoded PowerShell markers."
+}
