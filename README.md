@@ -1,6 +1,5 @@
 ﻿# Microsoft Sentinel SIEM Lab
 
-![Focus](https://img.shields.io/badge/Focus-Microsoft%20Sentinel-blue)
 ![Role](https://img.shields.io/badge/Role-SOC%20Analyst-green)
 ![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
 
@@ -10,14 +9,12 @@ Microsoft Sentinel SIEM Lab is a defensive project showing how I would design be
 
 ![Microsoft Sentinel SIEM Lab incident preview](docs/screenshots/report-preview.png)
 
-## Employer Review
+## At a glance
 
 | Area | Evidence |
 | --- | --- |
-| Target role | SOC Analyst / Microsoft Sentinel Junior Analyst |
 | Strongest proof | KQL detections, Sentinel-style sample logs, analytic rule metadata, triage playbook |
 | Start here | [docs/incident-triage-playbook.md](docs/incident-triage-playbook.md) |
-| Deeper review | [docs/employer-review.md](docs/employer-review.md) |
 | Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 ## What This Project Shows
