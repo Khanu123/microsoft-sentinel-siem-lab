@@ -1,21 +1,21 @@
-﻿# Microsoft Sentinel SIEM Lab
+# Microsoft Sentinel SIEM Lab
 
-![Role](https://img.shields.io/badge/Role-SOC%20Analyst-green)
-![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
+[![CI](https://github.com/Khanu123/microsoft-sentinel-siem-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/microsoft-sentinel-siem-lab/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-Microsoft Sentinel SIEM Lab is a defensive project showing how I would design beginner-friendly Sentinel detections, incident triage notes, and KQL analytics for common SOC scenarios.
+KQL analytics rules for Microsoft Sentinel covering common SOC scenarios, each validated against sample logs and paired with incident triage notes.
+
+## ATT&CK coverage
+
+| Detection | File | Technique |
+|---|---|---|
+| Encoded PowerShell | [`kql/encoded_powershell.kql`](kql/encoded_powershell.kql) | [T1059.001 PowerShell](https://attack.mitre.org/techniques/T1059/001/), [T1027 Obfuscated Files or Information](https://attack.mitre.org/techniques/T1027/) |
+| Failed logins followed by a success | [`kql/failed_then_success.kql`](kql/failed_then_success.kql) | [T1110 Brute Force](https://attack.mitre.org/techniques/T1110/) |
+| Privileged sign-in from an unusual location | [`kql/privileged_geo_anomaly.kql`](kql/privileged_geo_anomaly.kql) | [T1078 Valid Accounts](https://attack.mitre.org/techniques/T1078/) |
 
 ## Screenshot
 
 ![Microsoft Sentinel SIEM Lab incident preview](docs/screenshots/report-preview.png)
-
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Strongest proof | KQL detections, Sentinel-style sample logs, analytic rule metadata, triage playbook |
-| Start here | [docs/incident-triage-playbook.md](docs/incident-triage-playbook.md) |
-| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 ## What This Project Shows
 
